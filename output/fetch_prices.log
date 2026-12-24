@@ -600,3 +600,4 @@
 [2026-12-21T12:32:10.468835] Run: CBS niet bereikbaar – bestaande data ongewijzigd gelaten. Fout: ConnectionError: HTTPSConnectionPool(host='opendata.cbs.nl', port=443): Max retries exceeded with url: /ODataApi/odata/85592NED/TypedDataSet (Caused by NewConnectionError("HTTPSConnection(host='opendata.cbs.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 [2026-12-22T12:20:48.857791] Run: 71 maanden in compare_prices.csv. Gewijzigd: False
 [2026-12-23T11:56:43.763236] Run: 71 maanden in compare_prices.csv. Gewijzigd: False
+[2026-12-24T12:01:11.348659] Run: 71 maanden in compare_prices.csv. Gewijzigd: False
